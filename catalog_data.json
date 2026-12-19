@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Ноутбук Aurora X14",
+    "category": "Электроника",
+    "price": 89990.0,
+    "quantity": 5,
+    "description": "Лёгкий 14-дюймовый ноутбук для работы, учёбы и задач с графикой.",
+    "image": "electronics_laptop.svg"
+  },
+  {
+    "id": 2,
+    "name": "Смартфон Nova S",
+    "category": "Электроника",
+    "price": 54990.0,
+    "quantity": 8,
+    "description": "Смартфон с ярким AMOLED-экраном, быстрой зарядкой и камерой 50 Мп.",
+    "image": "electronics_phone.svg"
+  },
+  {
+    "id": 3,
+    "name": "Наушники Pulse Air",
+    "category": "Электроника",
+    "price": 12990.0,
+    "quantity": 15,
+    "description": "Беспроводные наушники с активным шумоподавлением и до 30 часов работы.",
+    "image": "electronics_headphones.svg"
+  },
+  {
+    "id": 4,
+    "name": "Умные часы TimeFit 2",
+    "category": "Электроника",
+    "price": 15990.0,
+    "quantity": 10,
+    "description": "Спортивные часы с пульсометром, GPS и защитой от воды.",
+    "image": "electronics_watch.svg"
+  },
+  {
+    "id": 5,
+    "name": "Футболка Basic Cotton",
+    "category": "Одежда",
+    "price": 1490.0,
+    "quantity": 40,
+    "description": "Хлопковая футболка свободного кроя на каждый день.",
+    "image": "clothing_tshirt.svg"
+  },
+  {
+    "id": 6,
+    "name": "Джинсовая куртка Denim Classic",
+    "category": "Одежда",
+    "price": 4990.0,
+    "quantity": 12,
+    "description": "Классическая джинсовая куртка из плотного хлопка.",
+    "image": "clothing_jacket.svg"
+  },
+  {
+    "id": 7,
+    "name": "Кроссовки Runner Pro",
+    "category": "Одежда",
+    "price": 6990.0,
+    "quantity": 20,
+    "description": "Лёгкие беговые кроссовки с амортизирующей подошвой.",
+    "image": "clothing_sneaker.svg"
+  },
+  {
+    "id": 9,
+    "name": "«Чистый код»",
+    "category": "Книги",
+    "price": 1890.0,
+    "quantity": 30,
+    "description": "Роберт Мартин. Практические приёмы написания поддерживаемого кода.",
+    "image": "books_code.svg"
+  },
+  {
+    "id": 10,
+    "name": "«Атомные привычки»",
+    "category": "Книги",
+    "price": 1490.0,
+    "quantity": 35,
+    "description": "Джеймс Клир. Простая система формирования полезных привычек.",
+    "image": "books_habits.svg"
+  },
+  {
+    "id": 11,
+    "name": "«Мастер и Маргарита»",
+    "category": "Книги",
+    "price": 1290.0,
+    "quantity": 22,
+    "description": "Михаил Булгаков. Одно из самых известных произведений русской литературы.",
+    "image": "books_novel.svg"
+  }
+]
