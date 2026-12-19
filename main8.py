@@ -57,5 +57,5 @@ def on_dsort(e):
     tb.update()
 slcd.on_value_change(on_sort)
 desc_ch.on_value_change(on_dsort)
-inp=ui.input("Search", on_change=lambda:search.refresh())
+inp=ui.input("Search").bind_value(tb, 'filter')
 ui.run()

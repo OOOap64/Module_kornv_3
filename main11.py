@@ -12,7 +12,7 @@ with ui.row():
         with ui.card():
             ui.label(pd['name'])
             ui.label(f'{pd['price']}')
-            ui.image(f"{pd['amount']}")
+            ui.label(f"{pd['amount']}")
             ui.image(pd['path'])
 
 ui.run()

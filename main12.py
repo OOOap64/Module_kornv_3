@@ -19,10 +19,11 @@ def catalog():
             if search.value.lower() in product['name'].lower() and cat.value.lower() in product['cat'].lower() :
                 with ui.card():
                     ui.label(product['name'])
+                    ui.label(product['cat'])
                     ui.label(f"{product['price']} руб.")
-search = ui.input('Поиск', value='',
+search = ui.input('Name', value='',
                   on_change=lambda: catalog.refresh())
-cat = ui.input('Поиск', value='',
+cat = ui.input('Category', value='',
                   on_change=lambda: catalog.refresh())
 catalog()
 ui.run()

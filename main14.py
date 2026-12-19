@@ -13,12 +13,12 @@ with ui.card():#.classes("p-1"):
     ui.label("Testing").classes("text-lime-600 bg-black-100")
 
 m=[
-    {"name":"AA", "contains":True},
-    {"name":"AA", "contains":True},
-    {"name":"AA", "contains":False},
-    {"name":"AA", "contains":False},
-    {"name":"AA", "contains":False},
-    {"name":"AA", "contains":True},
+    {"name":"A", "contains":True},
+    {"name":"B", "contains":True},
+    {"name":"C", "contains":False},
+    {"name":"D", "contains":False},
+    {"name":"E", "contains":False},
+    {"name":"F", "contains":True},
 ]
 with ui.card():
     for i in m:

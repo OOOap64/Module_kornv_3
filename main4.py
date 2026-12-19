@@ -7,5 +7,9 @@ cat=ui.select([
     "PC", "Monitpr", "Acsesuar"
 ])
 ui.label(name.value)
-ui.checkbox("SSSSS")
+ui.label("""
+Скотч двухсторонний, наноскотч OfficeSpace, 20 мм x 1 мм x 5 м, узкий, многоразовый, без следов
+""")
+
+ui.checkbox("Товар в наличий")
 ui.run()
